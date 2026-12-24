@@ -1,0 +1,10 @@
+# Pentaho ne lit pas de fichier .env : son équivalent est kettle.properties.
+# Ajoutez ces lignes, avec vos valeurs, au fichier :
+#   Windows : C:\Users\<vous>\.kettle\kettle.properties
+#   Linux / macOS : ~/.kettle/kettle.properties
+# puis redémarrez Spoon.
+AIRLINE_DB_HOST=localhost
+AIRLINE_DB_PORT=5432
+AIRLINE_DB_NAME=airline_dv
+AIRLINE_DB_USER=utilisateur
+AIRLINE_DB_PASSWORD=mot_de_passe
