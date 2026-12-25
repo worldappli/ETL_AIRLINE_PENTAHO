@@ -438,13 +438,13 @@
   </notepads>
   <connection>
     <name>airline-dv</name>
-    <server>pg-bi-data-science-bi.l.aivencloud.com</server>
+    <server>${AIRLINE_DB_HOST}</server>
     <type>POSTGRESQL</type>
     <access>Native</access>
-    <database>airline_dv</database>
-    <port>22481</port>
-    <username>avnadmin</username>
-    <password>Encrypted 41564e535f44326fccf0c88b1bf8a7affd4aa4588a9c8bdc</password>
+    <database>${AIRLINE_DB_NAME}</database>
+    <port>${AIRLINE_DB_PORT}</port>
+    <username>${AIRLINE_DB_USER}</username>
+    <password>${AIRLINE_DB_PASSWORD}</password>
     <servername/>
     <data_tablespace/>
     <index_tablespace/>
@@ -467,7 +467,7 @@
       </attribute>
       <attribute>
         <code>PORT_NUMBER</code>
-        <attribute>22481</attribute>
+        <attribute>${AIRLINE_DB_PORT}</attribute>
       </attribute>
       <attribute>
         <code>PRESERVE_RESERVED_WORD_CASE</code>
